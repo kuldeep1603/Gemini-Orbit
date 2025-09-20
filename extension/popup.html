@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Agentic Assistant</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #000;
+        color: #fff;
+        padding: 20px;
+        width: 300px;
+        min-height: 120px;
+        border-radius: 50px;
+      }
+
+      h3 {
+        margin: 0 0 8px 0;
+        font-size: 18px;
+      }
+
+      p {
+        margin: 0 0 12px 0;
+        font-size: 14px;
+        color: #ccc;
+      }
+
+      button {
+        width: 100%;
+        padding: 10px;
+        border-radius: 8px;
+        border: none;
+        background: #0094ed;
+        color: #000;
+        font-weight: 700;
+        cursor: pointer;
+        font-size: 14px;
+      }
+
+      button:hover {
+        background: #0094ed;
+      }
+
+      button:disabled {
+        background: #333;
+        color: #666;
+        cursor: not-allowed;
+      }
+
+      .status {
+        margin-top: 12px;
+        padding: 8px;
+        border-radius: 6px;
+        font-size: 12px;
+        text-align: center;
+      }
+
+      .status.error {
+        background: rgba(239, 68, 68, 0.1);
+        border: 1px solid rgba(239, 68, 68, 0.3);
+        color: #fca5a5;
+      }
+
+      .status.success {
+        background: #093149;
+        border: 1px solid #0094ed;
+        color: #0094ed;
+      }
+
+      .instructions {
+        margin-top: 12px;
+        font-size: 11px;
+        color: #888;
+        line-height: 1.3;
+      }
+    </style>
+  </head>
+  <body>
+    <h3>Agentic Assistant</h3>
+    <p>Open AI assistant overlay</p>
+    <button id="open">Open Overlay</button>
+
+    <div class="instructions">
+      <strong>Note:</strong> Works on regular websites (http/https). Not
+      available on chrome:// pages, extensions, or Chrome Web Store.
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
